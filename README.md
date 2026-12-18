@@ -106,7 +106,7 @@ Amravati, Maharashtra, India.
 ## 🔗 Project Links
 
 - Figma Prototype — Coming Soon
-- Demo Video — Coming Soon
+- Demo Video — https://screenapp.io/app/share/BOB6DV9wM7ZUmFt-JqbgJTUZ
 - Project Presentation — Coming Soon
 - Live Demo — Coming Soon
 
