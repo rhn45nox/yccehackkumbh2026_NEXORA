@@ -1,0 +1,9 @@
+OncoEvo-Nexus/
+├── frontend/
+├── backend/
+├── demo-data/
+├── documentation/
+├── screenshots/
+├── presentation/
+├── README.md
+└── .gitignore
