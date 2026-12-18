@@ -1,79 +1,92 @@
-# 🧬 OncoEvo Nexus
+# 🧬 OncoSight AI
 
-### AI-Powered Cancer Evolution & Resistance Intelligence
+### AI-Powered Oncology Decision Support Platform
 
-Developed by Team NEXORA | HackKumbh
+**Team NEXORA | HackKumbh | MED-03**
+
+---
 
 ## 📌 Problem Statement
 
-Somatic Mutational Signature, Clonal Evolution
-and Cancer Resistance Forecaster (MED-03)
+Somatic Mutational Signature, Clonal Evolution and Cancer Resistance Forecaster.
 
-## 📖 Project Overview
+Cancer continuously evolves through genetic mutations and subclonal adaptation. Conventional genomic analysis may overlook rare mutations, hidden pathway disruptions and resistant subclones, limiting the understanding of treatment resistance and disease progression.
 
-OncoEvo Nexus is a proposed AI-assisted computational
-oncology platform designed to analyse tumour genomic
-data, identify hidden mutation patterns, explore
-cancer evolution and forecast potential drug resistance.
+## 💡 Proposed Solution
 
-The platform aims to transform complex genomic data
-into understandable and explainable research insights.
+OncoSight AI is an AI-powered oncology decision-support platform designed to transform complex cancer genomic data into interpretable, evidence-based insights.
+
+The platform aims to identify mutational patterns, uncover biological pathway disruptions, reconstruct tumour evolution and forecast potential drug resistance.
 
 ## 🎯 Objectives
 
-- Identify hidden genetic mutation patterns.
-- Analyse disrupted biological pathways.
-- Explore tumour clonal evolution.
-- Identify potential drug-resistant subclones.
-- Provide explainable AI-driven insights.
+- Identify hidden genetic mutations.
+- Analyse mutational signatures.
+- Detect disrupted biological pathways.
+- Understand tumour clonal evolution.
+- Forecast potential drug resistance.
+- Provide transparent and explainable AI insights.
 
-## 🚀 Planned Key Features
+## 🚀 Proposed Key Features
 
-- BioData Integrity Engine
-- Mutational Signature Decomposer
-- Network-Aware Pathway Aggregator
-- Clonal Evolution Forecaster
-- Silent Resistance Radar
-- Tumour Digital Twin
-- Explainable AI
-- Oncology Decision Board
+### 1. Mutational Signature Decomposer
+Identifies mutation patterns and possible causes of DNA damage.
+
+### 2. Network-Aware Pathway Aggregator
+Identifies affected biological pathways and hidden genomic disruptions.
+
+### 3. Clonal Evolution & Resistance Forecaster
+Explores tumour evolution and potential treatment resistance.
+
+### 4. Resistance Radar
+Identifies early signals of potentially resistant tumour subclones.
+
+### 5. Tumour Digital Twin
+Simulates possible tumour behaviour and treatment scenarios.
+
+### 6. Explainable Oncology Decision Board
+Presents interpretable insights with supporting evidence and confidence limitations.
+
+## 🛡️ Backend Intelligence Layers
+
+- BioData Integrity — Genomic data validation
+- GeneShield — Genomic data privacy and security
+- XAI Engine — Explainable AI and evidence tracking
 
 ## 💻 Proposed Technology Stack
 
-| Category | Technology |
-|----------|------------|
+| Category | Technologies |
+|----------|--------------|
 | Frontend | React.js |
 | Backend | Python, FastAPI |
-| Graph Analysis | NetworkX |
-| Biological Databases | COSMIC, STRING, Reactome |
+| Graph Analytics | NetworkX |
+| Genomic Resources | COSMIC |
+| Biological Networks | STRING, Reactome |
 | UI/UX Design | Figma |
 | Version Control | GitHub |
 
 ## ⚙️ System Workflow
 
-1. Upload VCF/MAF genomic data
-2. Data validation and preprocessing
-3. Mutational signature analysis
-4. Biological pathway analysis
-5. Clonal evolution forecasting
-6. Resistance risk analysis
-7. Digital twin simulation
-8. Explainable results dashboard
+1. Genomic Data Input (VCF/MAF)
+2. Data Validation
+3. Data Preprocessing
+4. Mutational Signature Analysis
+5. Biological Pathway Analysis
+6. Clonal Evolution Forecasting
+7. Resistance Detection
+8. Tumour Digital Twin Simulation
+9. Explainable AI Analysis
+10. Oncology Decision Board
 
 ## 🌍 Expected Impact
 
-- Early investigation of potential drug resistance
-- Improved understanding of cancer evolution
-- Support for precision oncology research
-- Transparent and explainable AI insights
-- Virtual experimentation
-
-## 🔗 Project Links
-
-- Figma Prototype: Coming Soon
-- Demo Video: Coming Soon
-- Live Website: Coming Soon
-- Presentation: Coming Soon
+- Anticipatory Oncology
+- Precision Oncology
+- Hidden Mutation Discovery
+- Virtual Experimentation
+- Responsible and Explainable AI
+- Indian Genomic Population Awareness
+- Secure Genomic Data Handling
 
 ## 👥 Team NEXORA
 
@@ -90,17 +103,23 @@ into understandable and explainable research insights.
 P.R. Pote College of Engineering and Management,
 Amravati, Maharashtra, India.
 
+## 🔗 Project Links
+
+- Figma Prototype — Coming Soon
+- Demo Video — Coming Soon
+- Project Presentation — Coming Soon
+- Live Demo — Coming Soon
+
 ## 📊 Project Status
 
 🟡 Prototype Under Development
 
 ## ⚠️ Disclaimer
 
-This project is intended for research, educational
-and hackathon demonstration purposes only.
-It is not clinically validated and must not be used
-for medical diagnosis or treatment decisions.
+OncoSight AI is intended for research, educational and hackathon demonstration purposes only. Clinical validation is required before any real-world medical application.
 
 ---
 
-Developed with ❤️ by Team NEXORA
+**Developed by Team NEXORA**
+
+*Understanding Cancer Evolution. Anticipating Resistance.*
