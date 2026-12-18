@@ -149,7 +149,13 @@ Public, appropriately de-identified, or synthetic datasets should be used for de
 
 ## 👨‍💻 Contributors
 
-Add team member names and GitHub profiles here.
+
+TEAM NEXORA
+Rohan Dhamane
+Sparsh Kamble
+Sarang Tayade
+Aryan Rawale
+Sarthak Ingle
 
 ## 📄 License
 
