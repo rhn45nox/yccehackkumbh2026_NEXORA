@@ -1,166 +1,106 @@
-# 🧬 Cancer Resistance Forecaster
+# 🧬 OncoEvo Nexus
 
-### Somatic Mutational Signature, Clonal Evolution and Cancer Resistance Forecaster
+### AI-Powered Cancer Evolution & Resistance Intelligence
 
-**HackKumbh 2026 | MED-03 | MedTech**
+Developed by Team NEXORA | HackKumbh
 
-## 📌 Project Overview
+## 📌 Problem Statement
 
-Cancer Resistance Forecaster is an AI-powered computational oncology platform designed to analyze somatic mutations, identify hidden biological pathway disruptions, reconstruct tumour evolution, and forecast potential therapy resistance.
+Somatic Mutational Signature, Clonal Evolution
+and Cancer Resistance Forecaster (MED-03)
 
-The platform integrates bioinformatics, machine learning, network analysis, mathematical simulations, and explainable AI into a unified research decision-support system.
+## 📖 Project Overview
 
-## 🎯 Problem Statement
+OncoEvo Nexus is a proposed AI-assisted computational
+oncology platform designed to analyse tumour genomic
+data, identify hidden mutation patterns, explore
+cancer evolution and forecast potential drug resistance.
 
-Conventional single-gene hotspot analysis can overlook rare mutations, hidden pathway disruptions, and low-frequency resistant cancer subclones. These limitations make it difficult to understand tumour evolution and anticipate potential therapy resistance.
+The platform aims to transform complex genomic data
+into understandable and explainable research insights.
 
-Our proposed solution addresses these challenges through comprehensive genomic analysis, evidence-grounded explanations, and interactive tumour simulations.
+## 🎯 Objectives
 
-## 🚀 Key Features
+- Identify hidden genetic mutation patterns.
+- Analyse disrupted biological pathways.
+- Explore tumour clonal evolution.
+- Identify potential drug-resistant subclones.
+- Provide explainable AI-driven insights.
 
-### 1. Mutational Signature Decomposer
+## 🚀 Planned Key Features
 
-- Extracts 96-trinucleotide SBS and Indel signatures.
-- Identifies potential DNA damage and repair-associated patterns.
-- Matches mutational signatures against COSMIC reference data.
-- Displays signature contributions and fit quality.
+- BioData Integrity Engine
+- Mutational Signature Decomposer
+- Network-Aware Pathway Aggregator
+- Clonal Evolution Forecaster
+- Silent Resistance Radar
+- Tumour Digital Twin
+- Explainable AI
+- Oncology Decision Board
 
-### 2. Network-Aware Pathway Aggregator
+## 💻 Proposed Technology Stack
 
-- Identifies hidden biological pathway disruptions.
-- Analyzes gene and protein interaction networks.
-- Uses STRING and Reactome reference data.
-- Evaluates the combined impact of rare mutations.
+| Category | Technology |
+|----------|------------|
+| Frontend | React.js |
+| Backend | Python, FastAPI |
+| Graph Analysis | NetworkX |
+| Biological Databases | COSMIC, STRING, Reactome |
+| UI/UX Design | Figma |
+| Version Control | GitHub |
 
-### 3. Clonal Evolution and Resistance Forecaster
+## ⚙️ System Workflow
 
-- Estimates tumour clone populations using genomic data.
-- Reconstructs possible trunk and branch evolution trees.
-- Identifies potential resistance-associated subclones.
-- Simulates hypothetical therapy-rotation scenarios.
-- Visualizes tumour evolution through interactive fishplots.
+1. Upload VCF/MAF genomic data
+2. Data validation and preprocessing
+3. Mutational signature analysis
+4. Biological pathway analysis
+5. Clonal evolution forecasting
+6. Resistance risk analysis
+7. Digital twin simulation
+8. Explainable results dashboard
 
-### 4. Explainable Oncology Decision Board
+## 🌍 Expected Impact
 
-- Provides a unified oncology research dashboard.
-- Displays mutational signatures, pathways, and clonal architecture.
-- Presents evidence grounded in CIViC, COSMIC, and Reactome.
-- Communicates uncertainty and prediction limitations.
+- Early investigation of potential drug resistance
+- Improved understanding of cancer evolution
+- Support for precision oncology research
+- Transparent and explainable AI insights
+- Virtual experimentation
 
-### 5. Silent Resistance Radar
+## 🔗 Project Links
 
-- Highlights low-frequency resistance-associated candidate variants.
-- Ranks potentially important resistant subclones.
-- Evaluates mutation quality and supporting scientific evidence.
-- Provides research-oriented early warning signals.
+- Figma Prototype: Coming Soon
+- Demo Video: Coming Soon
+- Live Website: Coming Soon
+- Presentation: Coming Soon
 
-### 6. Evolutionary Tumour Digital Twin
+## 👥 Team NEXORA
 
-- Creates a simplified computational model of tumour evolution.
-- Simulates hypothetical treatment-pressure scenarios.
-- Compares possible future clone populations and tumour burden.
-- Provides interactive scenario comparison and sensitivity analysis.
+| Name | Role |
+|------|------|
+| Rohan Dhamane | Team Leader |
+| Sparsh Kamble | Team Member |
+| Aryan Rawale | Team Member |
+| Sarang Tayade | Team Member |
+| Sarthak Ingle | Team Member |
 
-## 🧠 Backend Intelligence Engines
+## 🏫 Institution
 
-### BioData Integrity
+P.R. Pote College of Engineering and Management,
+Amravati, Maharashtra, India.
 
-A quality-first data engine designed to validate genomic files, standardize biological information, detect inconsistencies, and ensure reproducibility.
+## 📊 Project Status
 
-### XAI Engine
+🟡 Prototype Under Development
 
-An explainable AI and evidence engine that provides transparent reasoning, scientific references, model assumptions, and uncertainty for analytical outputs.
+## ⚠️ Disclaimer
 
-### GeneShield
-
-A privacy and security layer designed to support secure genomic data handling, identifier redaction, access controls, and responsible data governance.
-
-### India-First Engine (Optional)
-
-A population-aware intelligence layer designed to investigate dataset representation, identify population-specific evidence gaps, and support subgroup validation when suitable data is available.
-
-## ⚙️ Proposed Technology Stack
-
-- Frontend: React.js
-- Backend: Python, FastAPI
-- Machine Learning: Scikit-learn
-- Bioinformatics: SigProfilerAssignment
-- Network Analysis: NetworkX
-- Mathematical Modelling: SciPy
-- Data Processing: Pandas, NumPy
-- Visualization: Plotly, D3.js
-- Advanced Graph Learning: PyTorch Geometric (Optional)
-- Version Control: Git and GitHub
-
-## 📊 Datasets and Scientific Resources
-
-- TCGA
-- cBioPortal
-- COSMIC Mutational Signatures
-- STRING
-- Reactome
-- DepMap
-- GDSC
-- CIViC
-
-## 🔄 System Workflow
-
-Secure Data Upload → Data Validation and Standardization → Mutational Signature Analysis → Pathway Analysis → Clonal Evolution Modeling → Silent Resistance Radar → Evolutionary Tumour Digital Twin → Explainable Oncology Decision Board.
-
-## 📈 Evaluation Targets
-
-- COSMIC signature recovery with cosine similarity ≥ 0.90.
-- Outperform the top-10 canonical oncogene baseline.
-- Detect hidden DNA-repair signatures in unseen tumour files.
-- Identify low-VAF resistance-associated branch clones.
-- Reconstruct possible trunk and branch clonal structures.
-- Provide reproducible and scientifically grounded results.
-
-## 👥 Target Users
-
-- Oncologists
-- Cancer Geneticists
-- Bioinformatics Researchers
-- Computational Biologists
-- Drug Discovery Research Teams
-
-## 🌍 Sustainable Development Goals
-
-- SDG 3: Good Health and Well-being
-- SDG 9: Industry, Innovation and Infrastructure
-
-## 💡 Project Innovation
-
-The proposed platform combines mutational signature analysis, biological network intelligence, clonal evolution forecasting, Silent Resistance Radar, and an Evolutionary Tumour Digital Twin within a unified explainable oncology research system.
-
-## 🔒 Privacy and Ethical Considerations
-
-The project is intended for research and decision-support purposes only. It is not a clinically validated diagnostic system and does not prescribe medical treatments.
-
-Public, appropriately de-identified, or synthetic datasets should be used for development and evaluation. All predictions must include relevant evidence, assumptions, and limitations.
-
-## 🏆 Hackathon
-
-- Event: HackKumbh 2026
-- Track: MedTech
-- Problem Statement: MED-03
-- Venue: Yeshwantrao Chavan College of Engineering, Nagpur
-- Project Type: Pure Software
-
-## 👨‍💻 Contributors
-
-
-TEAM NEXORA
-Rohan Dhamane
-Sparsh Kamble
-Sarang Tayade
-Aryan Rawale
-Sarthak Ingle
-
-## 📄 License
-
-License to be selected by the project team.
+This project is intended for research, educational
+and hackathon demonstration purposes only.
+It is not clinically validated and must not be used
+for medical diagnosis or treatment decisions.
 
 ---
 
-**Understanding Cancer. Anticipating Evolution. Empowering Precision Oncology.**
+Developed with ❤️ by Team NEXORA
